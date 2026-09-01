@@ -82,4 +82,4 @@ It is not certified emergency-response infrastructure and must not replace offic
 - Event: HackVerse: Into the Web
 - Organizer: IEEE Robotics and Automation Society, VIT Chennai Student Chapter
 - Festival: TechnoVIT 2026
-- Track: `[SOFTWARE / HARDWARE]`
+- Track: `SOFTWARE`
